@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">دفتر کل | GOD LEDGER</string>
+    <string name="app_subtitle">حسابداری حرفه‌ای ایرانی</string>
+    <string name="bank_disclaimer">نام بانک‌ها صرفاً برای دسته‌بندی حساب‌ها استفاده می‌شود و برنامه هیچ اتصال مستقیمی به سیستم بانکی ندارد.</string>
+    <string name="biometric_prompt_title">ورود امن به دفتر کل</string>
+    <string name="biometric_prompt_subtitle">برای باز کردن قفل برنامه اثر انگشت خود را تأیید کنید</string>
+    <string name="biometric_prompt_negative">استفاده از رمز عبور</string>
+</resources>

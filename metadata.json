@@ -1,0 +1,6 @@
+{
+  "name": "دفتر کل | GOD LEDGER",
+  "description": "اپلیکیشن حسابداری حرفه‌ای ایرانی با پشتیبانی از دفتر کل، دفتر روزنامه، چک صیادی، فاکتور رسمی PDF، تقویم شمسی و دستیار مالی آفلاین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
